@@ -1,6 +1,6 @@
 # Albino Geek Services Ltd.
 
-Production-grade MCP servers and agentic workflows — guides and pair-engineering sessions for builders who ship with AI agents in production.
+Guides, templates, and setup help that teach AI assistants how you work: rules they follow every time, skills they can reuse, and prompts that leave nothing to guess.
 
 No subscriptions. No retainers. No babysitting. One-time deliverables you own.
 
@@ -14,11 +14,10 @@ Until then, the website is the source of truth for offers, guides, and booking.
 
 ## Offers (on the site)
 
-| Track | What you get |
-|-------|----------------|
-| **MCP Production Playbook** | Written guide — failure modes after your first production MCP |
-| **Pair-engineering sessions** | Pre-paid 2 / 4 / 8 hour blocks — wire MCPs and agentic workflows live |
-| **Side-band installs** | Flat-fee Discord + buyer-bot wiring — no live calls |
+| Track | Buyer | Assumes |
+|-------|-------|---------|
+| **Everyday** | Professionals and owners who use AI assistants but do not code | A browser and an assistant subscription |
+| **Builder** | Developers and operators running agentic coding harnesses | A terminal and a repository |
 
 Details, pricing, and refunds: [albinogeek.com](https://albinogeek.com/).
 
