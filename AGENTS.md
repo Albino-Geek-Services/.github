@@ -17,4 +17,3 @@ There is no build or test suite. Before a commit, run `gitleaks git --redact --n
 
 - Public repo: nothing private, no client names, no pricing that is not already on the site.
 - Product repos stay private; the profile does not catalogue them.
-- Workflow actions are pinned to a full commit SHA.
