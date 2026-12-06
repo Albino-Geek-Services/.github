@@ -4,7 +4,7 @@ Org defaults for Albino Geek Services Ltd. GitHub treats this repo specially: `p
 
 ## Layout
 
-- `profile/README.md`: the public org profile. Offers and prices live on [albinogeek.com](https://albinogeek.com/); the profile points there and does not restate them.
+- `profile/README.md`: the public org profile. Offers and prices live on [albinogeek.com](https://albinogeek.com/); the profile names the tracks and links there for details and prices.
 - `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `SECURITY.md`, `SUPPORT.md`: org-wide defaults.
 - `.github/workflows/`: CodeQL, dependency review and OpenSSF Scorecard. `.github/dependabot.yml` covers the workflow actions.
 - `lefthook.yml` and `.gitleaks.toml`: the pre-commit secret scan.
