@@ -2,7 +2,7 @@
 
 ## Product / purchase support
 
-Guides, power packs, pair-engineering sessions, and refunds are handled through the site — not GitHub issues.
+Guides, pair-engineering sessions, and refunds are handled through the site — not GitHub issues.
 
 → [albinogeek.com](https://albinogeek.com/)
 
